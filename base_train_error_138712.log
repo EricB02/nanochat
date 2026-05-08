@@ -1,0 +1,72 @@
+2026-05-05 21:12:59,267 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-05-05 21:12:59,267 - nanochat.common - [33m[1mWARNING[0m - Peak flops undefined for: NVIDIA RTX A4500, MFU will show as 0%
+W0505 21:13:29.327000 2930435 .venv/lib/python3.10/site-packages/torch/_inductor/utils.py:1613] [0/0] Not enough SMs to use max_autotune_gemm mode
+Traceback (most recent call last):
+  File "/home2/eric/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home2/eric/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/scripts/base_train.py", line 511, in <module>
+    loss = model(x, y)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 414, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 845, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py", line 990, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py", line 974, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py", line 1695, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/compile_fx.py", line 1505, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/graph.py", line 2319, in compile_to_module
+    return self._compile_to_module()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/graph.py", line 2329, in _compile_to_module
+    mod = self._compile_to_module_lines(wrapper_code)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/graph.py", line 2397, in _compile_to_module_lines
+    mod = PyCodeCache.load_by_key_path(
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/codecache.py", line 3548, in load_by_key_path
+    mod = _reload_python_module(key, path, set_sys_modules=in_toplevel)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/runtime/compile_tasks.py", line 33, in _reload_python_module
+    exec(code, mod.__dict__, mod.__dict__)
+  File "/tmp/torchinductor_eric_brukner_students_fhnw/a3/ca3rjoruyhdvoyassrs3mvgfa5htrbk3kydye65i7snobug4pktz.py", line 8524, in <module>
+    async_compile.wait(globals())
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/async_compile.py", line 631, in wait
+    self._wait_futures(scope)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/async_compile.py", line 651, in _wait_futures
+    kernel = result.result()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/codecache.py", line 4289, in result
+    return self.result_fn()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/async_compile.py", line 461, in get_result
+    raise e.with_name(kernel_name) from e
+torch._inductor.exc.InductorError: SubprocException: An exception occurred in a subprocess:
+
+Name=triton_poi_fused__to_copy_add_clamp_mul_select_view_6
+Traceback (most recent call last):
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/compile_worker/subproc_pool.py", line 397, in do_job
+    result = job()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/runtime/compile_tasks.py", line 66, in _worker_compile_triton
+    kernel.precompile(warm_cache_only=True)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 439, in precompile
+    self._precompile_worker()
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 470, in _precompile_worker
+    compile_results.append(self._precompile_config(c))
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/runtime/triton_heuristics.py", line 778, in _precompile_config
+    binary = triton.compile(*compile_args, **compile_kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/triton/compiler/compiler.py", line 300, in compile
+    module = src.make_ir(target, options, codegen_fns, module_map, context)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/triton/compiler/compiler.py", line 80, in make_ir
+    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,
+triton.compiler.errors.CompilationError: at 1:0:
+def triton_poi_fused__to_copy_add_clamp_mul_select_view_6(in_ptr0, in_ptr1, in_ptr2, in_ptr3, in_ptr4, out_ptr0, xnumel, XBLOCK : tl.constexpr):
+^
+ValueError("type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5')")
+
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
