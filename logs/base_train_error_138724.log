@@ -1,0 +1,51 @@
+2026-05-05 21:39:50,336 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-05-05 21:39:50,337 - nanochat.common - [33m[1mWARNING[0m - Peak flops undefined for: NVIDIA RTX A4500, MFU will show as 0%
+W0505 21:57:18.971000 2949211 .venv/lib/python3.10/site-packages/torch/_inductor/utils.py:1613] [0/1] Not enough SMs to use max_autotune_gemm mode
+Traceback (most recent call last):
+  File "/home2/eric/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home2/eric/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/scripts/base_train.py", line 511, in <module>
+    loss = model(x, y)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 414, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 832, in compile_wrapper
+    return fn(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/nanochat/gpt.py", line 416, in forward
+    def forward(self, idx, targets=None, kv_cache=None, loss_reduction='mean'):
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py", line 1044, in _fn
+    return fn(*args, **kwargs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/aot_autograd.py", line 1130, in forward
+    return compiled_fn(full_args)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 339, in runtime_wrapper
+    all_outs = call_func_at_runtime_with_args(
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/utils.py", line 129, in call_func_at_runtime_with_args
+    out = normalize_as_list(f(args))
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/utils.py", line 103, in g
+    return f(*args)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/autograd/function.py", line 581, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 2118, in forward
+    fw_outs = call_func_at_runtime_with_args(
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/utils.py", line 129, in call_func_at_runtime_with_args
+    out = normalize_as_list(f(args))
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 526, in wrapper
+    return compiled_fn(runtime_args)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 724, in inner_fn
+    outs = compiled_fn(args)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/output_code.py", line 613, in __call__
+    return self.current_callable(inputs)
+  File "/mnt/nas05/clusterdata01/group/WODS/nanochat/nanochatNew/nanochat/.venv/lib/python3.10/site-packages/torch/_inductor/utils.py", line 3017, in run
+    out = model(new_inputs)
+  File "/tmp/torchinductor_eric_brukner_students_fhnw/bx/cbx7khptmvisvconf5vegzlrxk7qt665ea6jijbntpx3qzn53f27.py", line 8965, in call
+    buf778 = empty_strided_cuda((8192, 6144), (6144, 1), torch.bfloat16)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 96.00 MiB. GPU 0 has a total capacity of 19.57 GiB of which 56.00 MiB is free. Including non-PyTorch memory, this process has 19.51 GiB memory in use. Of the allocated memory 19.07 GiB is allocated by PyTorch, and 219.23 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

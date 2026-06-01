@@ -1,0 +1,31 @@
+2026-05-09 11:51:27,900 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-05-09 11:51:27,901 - nanochat.common - [33m[1mWARNING[0m - Peak flops undefined for: NVIDIA RTX A4500, MFU will show as 0%
+W0509 11:52:38.008000 2477793 .venv/lib/python3.10/site-packages/torch/_inductor/utils.py:1613] [0/0] Not enough SMs to use max_autotune_gemm mode
+2026-05-09 14:59:57,087 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_019000.pt
+2026-05-09 14:59:57,095 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_019000.json
+2026-05-09 15:00:05,675 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_019000_rank0.pt
+2026-05-09 17:35:27,086 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_020000.pt
+2026-05-09 17:35:27,095 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_020000.json
+2026-05-09 17:35:36,481 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_020000_rank0.pt
+2026-05-09 20:11:10,811 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_021000.pt
+2026-05-09 20:11:10,819 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_021000.json
+2026-05-09 20:11:19,187 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_021000_rank0.pt
+2026-05-09 22:46:45,558 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_022000.pt
+2026-05-09 22:46:45,568 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_022000.json
+2026-05-09 22:46:54,686 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_022000_rank0.pt
+2026-05-10 01:22:17,596 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_023000.pt
+2026-05-10 01:22:17,603 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_023000.json
+2026-05-10 01:22:26,029 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_023000_rank0.pt
+2026-05-10 03:57:50,894 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_024000.pt
+2026-05-10 03:57:50,905 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_024000.json
+2026-05-10 03:58:00,185 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_024000_rank0.pt
+2026-05-10 06:33:32,626 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_025000.pt
+2026-05-10 06:33:32,634 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_025000.json
+2026-05-10 06:33:41,291 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_025000_rank0.pt
+2026-05-10 09:09:14,875 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_026000.pt
+2026-05-10 09:09:14,884 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_026000.json
+2026-05-10 09:09:24,108 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_026000_rank0.pt
+2026-05-10 11:45:00,532 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /home2/eric/.cache/nanochat/base_checkpoints/d24/model_027000.pt
+2026-05-10 11:45:00,543 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /home2/eric/.cache/nanochat/base_checkpoints/d24/meta_027000.json
+2026-05-10 11:45:10,281 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /home2/eric/.cache/nanochat/base_checkpoints/d24/optim_027000_rank0.pt
+slurmstepd-calc-g-008: error: *** JOB 139569 ON calc-g-008 CANCELLED AT 2026-05-10T11:50:57 DUE TO TIME LIMIT ***
