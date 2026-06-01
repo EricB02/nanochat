@@ -29,4 +29,4 @@ python -m scripts.base_train \
   --core-metric-every=-1 \
   --save-every=1000 \
   --sample-every=1000 \
-  --resume-from-step=9000
+  --resume-from-step=18000
